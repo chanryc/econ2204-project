@@ -1,4 +1,5 @@
-# econ2204-project
+# ECON2204 Project: Building an Economic Model
+Chanry Chen
 
 ## Policy Question
 The policy question that I aim to answer focuses on how the Fed should respond when AI automation changes unemployment. If AI automation raises the natural rate of unemployment and the Fed takes several years to recognize it, should the Fed's Taylor rule put more weight on inflation or on its estimate of the output gap? This question matters because the Taylor rule, a common guide for setting the Fed's interest rate, depends on a number it can't actually observe. The Taylor rule tells the Fed to lower rates when output looks below potential, but potential output and the natural rate of unemployment can only be estimated. If AI changes the labor market faster than those estimates update, the Fed could read structural unemployment as a weak economy and keep rates too low. The people affected go beyond those who lose jobs to automation. If the Fed gets it wrong, everyone pays through higher inflation, likely including households on fixed incomes and lower-income families who spend more of their income on necessities. If the Fed relies too much on its output gap estimate, a problem that starts with AI-exposed workers could turn into higher inflation for everyone.

@@ -1,0 +1,5 @@
+scenario_id,scenario,theta_pi,theta_Y,N,total_loss,peak_inflation,output_lost_percent_years,year_inflation_stays_within_0.1
+baseline,"Baseline: gap-focused, N=4",0.5,1.0,4,1.6694552667087477,2.332587014044372,1.1891611093607461,23
+scen1,"Scenario 1: inflation-focused, N=4",1.5,0.2,4,0.06019339711911406,2.074362019940251,0.2974353817229951,0
+scen2_gap,"Scenario 2: gap-focused, N=2",0.5,1.0,2,0.34836788343984215,2.1176470588235294,0.4263485065486028,4
+scen2_infl,"Scenario 2: inflation-focused, N=2",1.5,0.2,2,0.020706420704226108,2.0317460317460316,0.12698098013250111,0

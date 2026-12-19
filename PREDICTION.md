@@ -26,7 +26,8 @@ Prior to the Fed updating its estimate, the model should show output above its t
  
 ### Falsification condition
 The model would disagree with the theory if the gap-focused rule gives an equal or lower total loss than the inflation-focused rule. It would also disagree if inflation did not rise above 2 percent while the Fed was using its outdated potential output estimate.
- 
+
+ ---
  
  ### Added Prediction: sensitivity check
  ### 12/19/2026
